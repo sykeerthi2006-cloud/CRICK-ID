@@ -1,0 +1,12 @@
+node_modules/
+.venv/
+__pycache__/
+dist/
+.env
+*.db
+backend/settings.json
+dataset/*
+!dataset/README.md
+trained_models/*
+!trained_models/README.md
+results/

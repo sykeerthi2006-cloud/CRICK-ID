@@ -1,0 +1,9 @@
+@import "tailwindcss";
+:root{--bg:#0d1420;--panel:#141e2e;--line:#27364d;--text:#e6edf5;--accent:#35c5e0}
+:root.light{--bg:#eef2f6;--panel:#fff;--line:#cbd5e1;--text:#142033;--accent:#08758c}
+body{background:var(--bg);color:var(--text);font-family:Bahnschrift,"Segoe UI",sans-serif}
+.card{background:var(--panel);border:1px solid var(--line);border-radius:6px;padding:1.25rem}
+.btn{border:1px solid var(--accent);color:var(--accent);border-radius:4px;padding:.4rem .9rem;cursor:pointer}
+.btn:disabled{opacity:.4;cursor:default}
+input,select{background:var(--bg);border:1px solid var(--line);border-radius:4px;padding:.4rem}
+td,th{border-bottom:1px solid var(--line);padding:.45rem;text-align:left}
